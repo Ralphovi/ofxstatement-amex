@@ -1,0 +1,2 @@
+# Golden OFX files: kept byte for byte (ofxstatement writes CRLF in the header).
+*.expected.ofx -text whitespace=cr-at-eol

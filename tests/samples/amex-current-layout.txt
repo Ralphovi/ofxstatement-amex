@@ -1,0 +1,73 @@
+                        American Express Card                                                                                                Sie erreichen Ihren
+                                                                                                                                             Kundenservice unter:
+                                                                                                                                             000 0000 0000
+
+ Monatsabrechnung                                                                                                        Seite 1 von 2
+ Angefertigt für                                                                                      Ihre Karten-Nr.                   Datum
+ MAX MUSTERMANN                                                                        xxxx-xxxxxx-00000                      02.03.31
+
+           Saldo der letzten                   Gutschriften         Neue Belastungen                Neuer Saldo                   Zu zahlender
+       Abrechnung in EUR                           in EUR                  in EUR                    in EUR                       Betrag in EUR
+
+
+                      250,00       -              300,00    +               496,63    =               446,63                        446,63
+
+ Der Betrag wird frühestens 5 Tage nach dem Datum der Abrechnung abgebucht.
+
+ Abrechnungszeitraum                        vom 03.02.31 bis 02.03.31
+
+ Umsatz vom Buchungsdatum           Details                                                                           Betrag in Fremdwährung               Betrag EUR
+
+ 20.02             20.02            ZAHLUNG/ÜBERWEISUNG ERHALTEN BESTEN DANK                                                                                 250,00
+ Karten-Nr. xxxx-xxxxxx-00000                                                                                                                            GUTSCHRIFT
+
+ Saldo des laufenden Monats für MAX MUSTERMANN
+ Karten-Nr. xxxx-xxxxxx-00000
+
+ 01.02             02.02            EXAMPLE BAKERY                MUSTERSTADT                                                                                  4,50
+
+ 13.02             14.02            EXAMPLE CAFE                  MUSTERSTADT                                                                                  3,20
+
+ 13.02             14.02            EXAMPLE CAFE                  MUSTERSTADT                                                                                  3,20
+
+ 20.02             22.02            EXAMPLE HOTEL                 SAMPLE CITY                                                         120.00                 112,34
+                                                                                                                                   US-Dollar
+       Referenzwechselkurs 1.0897 + Entgelt in EUR 2,20
+
+ 25.02             26.02            EXAMPLE SHOP                  MUSTERSTADT                                                                                 50,00
+                                                                                                                                                         GUTSCHRIFT
+
+
+                  American Express Europe S.A. (Germany branch), Beispielweg 1, 00000 Musterstadt, Registergericht Musterstadt HRB 000000
+ ..........
+ Ihre Karten-Nr.
+ MUSTERSTRASSE 1
+ 00000 MUSTERSTADT
+                        American Express Card
+
+
+
+ Monatsabrechnung                                                                                                        Seite 2 von 2
+ Angefertigt für                                                                                      Ihre Karten-Nr.                   Datum
+ MAX MUSTERMANN                                                                        xxxx-xxxxxx-00000                      02.03.31
+
+ Umsatz vom Buchungsdatum           Details                                                                           Betrag in Fremdwährung               Betrag EUR
+
+ 26.02             27.02            EXAMPLE AIRLINE               EXAMPLE.COM                                                                                321,39
+                                    Flugschein Nr: 0000000000000                          Reisender: MUSTERMANN/MAX
+                                    Flugstrecke: AAA - BBB
+
+ 27.02             28.02            EXAMPLE SHOP                  MUSTERSTADT                                                                                 40,00
+
+ Saldo des laufenden Monats für MAX MUSTERMANN                                                                                                               434,63
+
+ Saldo des laufenden Monats für ERIKA MUSTERMANN
+ Karten-Nr. xxxx-xxxxxx-00002
+
+ 28.02             01.03            EXAMPLE BOOKSHOP              MUSTERSTADT                                                                                 12,00
+
+ Saldo des laufenden Monats für ERIKA MUSTERMANN                                                                                                              12,00
+
+ Hinweise zu Ihrer Kartenabrechnung
+ Überprüfen Sie jede Abrechnung auf Richtigkeit.
+ Bei Fremdwährungsumsätzen wird ein Entgelt in Höhe von 2 % auf den Umsatz erhoben.

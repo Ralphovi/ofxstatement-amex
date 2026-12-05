@@ -1,0 +1,58 @@
+name: Test
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v5
+      with:
+        python-version: ${{ matrix.python-version }}
+
+    # pdftotext lays out the statement's columns; the tests run it on PDFs
+    # they typeset from the synthetic fixtures.
+    - name: Install poppler-utils
+      run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -e ".[dev]"
+
+    - name: Test
+      run: pytest
+
+    - name: Mypy
+      run: mypy src tests
+
+    - name: Black
+      run: black --check src tests
+
+    - name: Ruff
+      run: ruff check src tests
+
+  # Single stable job that branch protection can target.
+  # Passes only when all matrix builds pass.
+  all-checks:
+    needs: build
+    runs-on: ubuntu-latest
+    if: always()
+    steps:
+      - name: Check all matrix jobs passed
+        run: |
+          if [ "${{ needs.build.result }}" != "success" ]; then
+            echo "One or more matrix jobs failed"
+            exit 1
+          fi
