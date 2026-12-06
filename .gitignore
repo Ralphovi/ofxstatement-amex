@@ -1,0 +1,23 @@
+*.pyc
+*.swp
+develop-eggs
+dist
+src/*.egg-info
+tags
+build
+eggs
+.venv
+.project
+.pydevproject
+*.sublime*
+.coverage
+.pytest_cache/
+__pycache__/
+*.csv
+
+# Claude Code machine-local files: may hold recorded commands with secrets; never commit
+**/.claude/settings.local.json*
+CLAUDE.local.md
+
+# Statements are personal: never commit one (fixtures are synthetic .txt)
+*.pdf

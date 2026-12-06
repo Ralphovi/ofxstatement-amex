@@ -1,0 +1,50 @@
+                                                                                                                                             www.americanexpress.de
+                        American Express Card                                                                                                Sie erreichen Ihren
+                                                                                                                                             Kundenservice unter:
+                                                                                                                                             000 0000 0000
+
+ Monatsabrechnung                                                                                                        Seite 1 von 1
+ Angefertigt für                                                                                      Ihre Karten-Nr.                   Datum
+ MAX MUSTERMANN                                                                        xxxx-xxxxxx-00000                      04.07.30
+
+           Saldo der letzten                   Gutschriften         Neue Belastungen                Neuer Saldo                   Zu zahlender
+       Abrechnung in EUR                           in EUR                  in EUR                    in EUR                       Betrag in EUR
+
+
+                    35,00 CR       -               35,00    +                60,00    =             10,00 CR                          0,00
+
+ Der Betrag wird frühestens 5 Tage nach dem Datum der Abrechnung abgebucht.
+
+ Abrechnungszeitraum                            vom 05.06.30 bis 04.07.30
+
+
+ Umsatz vom Buchungsdatum           Details                                                                           Betrag in Fremdwährung               Betrag EUR
+
+
+ 15.06             15.06            LASTSCHRIFT ERHALTEN                                                                                                      20,00
+ Karten-Nr. xxxx-xxxxxx-00000                                                                                                                                     CR
+ Saldo des laufenden Monats für MAX MUSTERMANN
+ Karten-Nr. xxxx-xxxxxx-00000
+
+ 18.06             19.06            EXAMPLE SHOP                  MUSTERSTADT                                                                                 10,00
+
+ 20.06             21.06            EXAMPLE SHOP                  MUSTERSTADT                                                                                 15,00
+                                                                                                                                                                  CR
+                                    Rueckgabe Nr: 0000                                    Filiale: 0
+
+ Saldo des laufenden Monats für MAX MUSTERMANN                                                                                                                 5,00
+                                                                                                                                                                  CR
+ Sonstige Transaktionen
+ 01.07             01.07            GUTHABEN ZURÜCKERSTATTET                                                                                                  50,00
+ Saldo sonstige Transaktionen                                                                                                                                 50,00
+
+
+                  American Express Services Europe Limited, Beispielweg 1, 00000 Musterstadt, Registergericht Musterstadt HRB 00000
+ ..........
+ Ihre Karten-Nr.
+ MUSTERSTRASSE 1
+ 00000 MUSTERSTADT
+
+ Hinweise zu Ihrer Kartenabrechnung
+ Überprüfen Sie jede Abrechnung auf Richtigkeit.
+ Bei Fremdwährungsumsätzen wird ein Entgelt in Höhe von 2 % auf den Umsatz erhoben.
