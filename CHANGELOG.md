@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-06
+
 ### Added
 - First version: converts American Express (Germany) monthly card
   statements (PDF, through `pdftotext -layout`, or extracted `.txt`) to an
